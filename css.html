@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Simple Portfolio</title>
+  <style>
+    body {
+      font-family: italic;
+      margin: 0;
+      padding: 0;
+      background: rgb(241, 142, 159);
+      color: black;
+    }
+    header {
+      background-color: orange;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    nav a {
+      margin: 0 10px;
+      text-decoration: none;
+      color: white;
+      font-weight: bold;
+    }
+    .container {
+      width: 80%;
+      margin: 20px auto;
+    }
+    h2 {
+      color: rgb(2, 2, 29);
+    }
+    .projects, .about, .contact {
+      margin-bottom: 40px;
+    }
+    .project, .card {
+      background: white;
+      padding: 15px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      margin-bottom: 20px;
+    }
+    footer {
+      text-align: center;
+      padding: 15px;
+      background: black;
+      color: white;
+    }
+    input, textarea, button {
+      width: 100%;
+      padding: 10px;
+      margin-top: 10px;
+      border-radius: 5px;
+      border: 1px solid palegoldenrod;
+    }
+    button {
+      background-color: olivedrab;
+      color: white;
+      border: none;
+      cursor: pointer;
+    }
+    button:hover {
+      background: rgb(123, 243, 123);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Shrutish Thakur</h1>
+    <p>Web Developer | Designer | Programmer</p>
+    <nav>
+      <a href="#projects">Projects</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <div class="container">
+    <section id="projects" class="projects">
+      <h2>Projects</h2>
+      <div class="project">
+        <h3>Weather App</h3>
+        <p>A simple app to check weather updates using an API.</p>
+      </div>
+      <div class="project">
+        <h3>Portfolio Website</h3>
+        <p>Responsive portfolio website built with HTML and CSS.</p>
+      </div>
+    </section>
+
+    <section id="about" class="about">
+      <h2>About Me</h2>
+      <div class="card">
+        <p>Hello! I'm a Backend developer passionate about solving problems and creating Applications. I enjoy working with Java, Spring Boot, and DSA to bring ideas to life.</p>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <h2>Contact</h2>
+      <div class="card">
+        <form>
+          <input type="text" placeholder="Your Name" required>
+          <input type="email" placeholder="Your Email" required>
+          <textarea rows="5" placeholder="Your Message"></textarea>
+          <button type="submit">Send</button>
+        </form>
+      </div>
+    </section>
+  </div>
+</body>
+</html>
